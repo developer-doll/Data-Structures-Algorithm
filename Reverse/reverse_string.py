@@ -35,33 +35,6 @@ Time complexity : O(n)
 Space complexity : O(1)
 '''
 
-'''
-Python is case-sensitive 
-Madam ---> The 'M' != 'm'
-'''
-def case(s1):
-    l_case = s1.lower()
-
-    left = 0
-    right = len(l_case) - 1
-
-    while left < right:
-        l_case[left],l_case[right] = l_case[right],l_case[left]
-
-        left += 1
-        right -= 1
-
-        return True
-
-    return False
-
-s1 = "Level"
-print(case(s1))
-
-'''
-Time complexity : O(n)
-Space complexity : O(1)
-'''
 #=================================================
 
 #In-Built
